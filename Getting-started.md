@@ -1,0 +1,3 @@
+To use this package, you need to download it. The creator of it had been too lazy to put it on pypi yet. So you must download it from github. To do that type:
+`git clone https://github.com/crevisadventure/AdventureBuilder.git`
+ More to come....
